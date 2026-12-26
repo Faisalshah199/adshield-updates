@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
-  "sha256": "4973cf0c0873820867454b30e1defa7590b6bba099580289f32b6f031c649959",
-  "notes": "v2.4: Fixed mid-session VPN internet disconnect bug (12s keepalive with missed-echo dead-tunnel detection + immediate socket close on TUN write errors + seamless auto-reconnect); added fast 315 Mbps Mexico server (187.138.58.108) with automatic backup failover; removed offline Malaysia & Latvia volunteer nodes; added multi-mirror VPNGate fetching; auto-clears stale Google location cookies in AdShield Browser on country switch + 1-tap Test Google Location."
+  "sha256": "c7270566e3fa0826b5eb652bdb5fe051928cec6b338c0af8e22bae0a8c3a24a5",
+  "notes": "v2.5: Zero DNS leak during Full VPN (DoH now exits through the VPN tunnel so Google/CDNs never see Pakistan DNS); added non-blocking VPN writer thread + 7s data-plane zombie blackhole watchdog so internet never freezes; fixed persistent Google location cookie clearing + Google /ncr bookmark; added OTA/server-list CDN cache busting; auto-resets removed offline countries to Auto; replaced flaky Mexico with stability-verified Norway (81.191.241.27)."
 }
