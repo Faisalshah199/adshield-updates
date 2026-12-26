@@ -3,6 +3,5 @@
   "versionName": "2.3",
   "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
   "sha256": "f093da86b73b96804d8f267ee86fa7167eba7ec2acd1caef2a36adb5a0af8a8b",
-  "size": 2106105,
-  "changelog": "v2.3: Fixed USA VPN (removed Eero Device Paused & TCP-blocked nodes, promoted residential Comcast US exit), upgraded VPN tunnel verification to real HTTP 1.1.1.1 Cloudflare check, blocked unverified live VPNGate countries (removes broken India), improved Mexico 1st-attempt reliability on 4.5G (7.5s connect + 3.5s HTTP probe with 900ms SYN retry)."
+  "notes": "v2.3: Fixed USA VPN (removed Eero Device Paused & TCP-blocked nodes, promoted residential Comcast US exit 174.181.94.226); upgraded VPN tunnel check to real HTTP 1.1.1.1 Cloudflare verification; blocked unverified live VPNGate countries from picker (removes broken India); improved Mexico 1st-attempt reliability on 4.5G (7.5s connect + 3.5s HTTP probe with 900ms SYN retry)."
 }
