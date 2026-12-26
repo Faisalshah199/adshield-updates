@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
-  "sha256": "d0b2f3deff8e72e348d83ecb615413a26c3f0e8a2792272dbcf4d6a69d34bfef",
-  "notes": "v2.1: Fixed 3.8-4.1s VPN DNS timeout lag (direct protected SSLSocket DoH); prioritized clean residential ISP servers over shared SoftEther pool so Google updates location more reliably; removed mislabeled Romania node (exited in Tokyo); dynamic country picker now shows only currently online countries (Japan, South Korea, Vietnam, Thailand, UK, Latvia, etc.)."
+  "sha256": "75087427e0ba8f844df1f2c5d31d6f4163f89348edba217ad8f9633fbfa23945",
+  "notes": "v2.2: Expanded Free VPN to 10 live-verified working countries (United States, France, Malaysia, Japan, South Korea, Vietnam, Thailand, Latvia, Mexico, Venezuela) with 37 verified servers; fixed Mexico (replaced dead node with verified 187.149.99.126:992) and filtered out dead/UDP-only servers like Portugal; auto-hides offline countries for 15 minutes and merges curated multi-country pool with live TCP VPNGate feed."
 }
