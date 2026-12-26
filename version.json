@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
-  "sha256": "f093da86b73b96804d8f267ee86fa7167eba7ec2acd1caef2a36adb5a0af8a8b",
-  "notes": "v2.3: Fixed USA VPN (removed Eero Device Paused & TCP-blocked nodes, promoted residential Comcast US exit 174.181.94.226); upgraded VPN tunnel check to real HTTP 1.1.1.1 Cloudflare verification; blocked unverified live VPNGate countries from picker (removes broken India); improved Mexico 1st-attempt reliability on 4.5G (7.5s connect + 3.5s HTTP probe with 900ms SYN retry)."
+  "sha256": "4973cf0c0873820867454b30e1defa7590b6bba099580289f32b6f031c649959",
+  "notes": "v2.4: Fixed mid-session VPN internet disconnect bug (12s keepalive with missed-echo dead-tunnel detection + immediate socket close on TUN write errors + seamless auto-reconnect); added fast 315 Mbps Mexico server (187.138.58.108) with automatic backup failover; removed offline Malaysia & Latvia volunteer nodes; added multi-mirror VPNGate fetching; auto-clears stale Google location cookies in AdShield Browser on country switch + 1-tap Test Google Location."
 }
