@@ -1,1 +1,7 @@
-{"versionCode":9,"versionName":"1.8","apkUrl":"https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk","sha256":"8b98cb46897f84cfc5a0781925032f798decd9ba59e3247c5b5f0d659cdd2da6","notes":"v1.8: Fixed app freeze/ANR bug completely (removed UI-thread lock deadlock so Power Orb, Ad Blocker, Free VPN, Country Picker & Verify IP respond instantly!), added 3-tier VPN server fallback (VPNGate -> GitHub mirror -> 42 built-in verified servers) so VPN connects even if ISP blocks vpngate.net."}
+{
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
+  "sha256": "f78a4137d0fc50b3384643db4cdde0b42a046b1e551b7f1e3c73ef9ad4db27c7",
+  "notes": "v1.9: Fixed Free VPN immediate disconnect (real MS-SSTP Crypto Binding + hub broadcast filtering for lower battery); fixed Ad Blocker/VPN buttons so toggling Ad Blocker never activates VPN and VPN drops keep Ad Blocker ON; added X (Twitter) ad blocking (native app + browser + X bookmark); added Browser Data Saver (Lite Mode), Reset Stats, and DNS-independent 1.1.1.1 IP/Location verification."
+}
