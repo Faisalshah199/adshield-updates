@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
-  "sha256": "1da82f3257ef6260fee807f676692f6a3710205ebb62aaf7974b02c9c9106166",
-  "notes": "v2.0: Fixed critical Android VPN socket-protect routing loop (bind before protect + live post-connect routing check + MTU 1280 + verified UK/JP/KR/TH/VN/RO nodes); fixed YouTube Shorts Sponsored/Install ads with instant swipe-up; hardened YouTube video Skip button; boosted Facebook Browser speed (Meta beacon blocking + no background video preloading + FB Lite bookmark); added This Session stats in App Battery Usage."
+  "sha256": "d0b2f3deff8e72e348d83ecb615413a26c3f0e8a2792272dbcf4d6a69d34bfef",
+  "notes": "v2.1: Fixed 3.8-4.1s VPN DNS timeout lag (direct protected SSLSocket DoH); prioritized clean residential ISP servers over shared SoftEther pool so Google updates location more reliably; removed mislabeled Romania node (exited in Tokyo); dynamic country picker now shows only currently online countries (Japan, South Korea, Vietnam, Thailand, UK, Latvia, etc.)."
 }
