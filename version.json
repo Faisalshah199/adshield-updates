@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
-  "sha256": "c7270566e3fa0826b5eb652bdb5fe051928cec6b338c0af8e22bae0a8c3a24a5",
-  "notes": "v2.5: Zero DNS leak during Full VPN (DoH now exits through the VPN tunnel so Google/CDNs never see Pakistan DNS); added non-blocking VPN writer thread + 7s data-plane zombie blackhole watchdog so internet never freezes; fixed persistent Google location cookie clearing + Google /ncr bookmark; added OTA/server-list CDN cache busting; auto-resets removed offline countries to Auto; replaced flaky Mexico with stability-verified Norway (81.191.241.27)."
+  "sha256": "ddfe2552ac6ddc20f8ba6fff45b04f0ac61a2e159d6b6344e9f16e466c628269",
+  "notes": "v2.6: Added Gmail Sponsored / Google Ads blocker (strictly matches Sponsored/Ad inbox cards like 'Sponsored · Google Ads' while never touching real emails; dismisses via inline Delete/Dismiss, horizontal swipe, or 3-dot Delete ad menu), plus web Gmail ad hiding in AdShield Browser and a new 'Gmail app ads' toggle."
 }
