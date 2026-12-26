@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/Faisalshah199/adshield-updates/main/AdShield.apk",
-  "sha256": "f78a4137d0fc50b3384643db4cdde0b42a046b1e551b7f1e3c73ef9ad4db27c7",
-  "notes": "v1.9: Fixed Free VPN immediate disconnect (real MS-SSTP Crypto Binding + hub broadcast filtering for lower battery); fixed Ad Blocker/VPN buttons so toggling Ad Blocker never activates VPN and VPN drops keep Ad Blocker ON; added X (Twitter) ad blocking (native app + browser + X bookmark); added Browser Data Saver (Lite Mode), Reset Stats, and DNS-independent 1.1.1.1 IP/Location verification."
+  "sha256": "1da82f3257ef6260fee807f676692f6a3710205ebb62aaf7974b02c9c9106166",
+  "notes": "v2.0: Fixed critical Android VPN socket-protect routing loop (bind before protect + live post-connect routing check + MTU 1280 + verified UK/JP/KR/TH/VN/RO nodes); fixed YouTube Shorts Sponsored/Install ads with instant swipe-up; hardened YouTube video Skip button; boosted Facebook Browser speed (Meta beacon blocking + no background video preloading + FB Lite bookmark); added This Session stats in App Battery Usage."
 }
